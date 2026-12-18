@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "umbra-spear-pvp",
+  "version": "${version}",
+  "name": "Umbra Spear PvP",
+  "description": "One key (default G): switch to your best Lunge spear, jab, switch back. Hold to repeat. Same-tick swap, no empty slot needed. Delay adjustable in game (key H / Mod Menu).",
+  "authors": ["Umbra Mods"],
+  "license": "CC0-1.0",
+  "icon": "assets/umbra-spear-pvp/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["net.umbra.spearpvp.UmbraSpearClient"],
+    "modmenu": ["net.umbra.spearpvp.UmbraModMenu"]
+  },
+  "mixins": ["umbra-spear-pvp.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "suggests": {
+    "modmenu": "*"
+  }
+}

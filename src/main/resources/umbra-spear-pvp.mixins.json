@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "package": "net.umbra.spearpvp.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [],
+  "client": [
+    "MinecraftAccessor",
+    "MultiPlayerGameModeAccessor"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
